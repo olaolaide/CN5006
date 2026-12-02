@@ -11,7 +11,8 @@ import DisplayData from "./DisplayData";
 //variable Books  as data recieved  axious lib
 export default function FncDisplayBooks() {
   const [Books, setBooks] = useState([]);
-  const url = "https://cautious-meme-5g4gwvgw54pw24vwv-5000.app.github.dev/";
+  const url =
+    "https://cautious-meme-5g4gwvgw54pw24vwv-5000.app.github.dev/allbooks";
 
   useEffect(() => {
     axios

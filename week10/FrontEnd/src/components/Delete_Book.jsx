@@ -10,7 +10,7 @@ export default function DeleteBook(props) {
     console.log("useeff delete" + params.id);
     axios
       .post(
-        "https://cautious-meme-5g4gwvgw54pw24vwv-5000.app.github.dev/" +
+        "https://cautious-meme-5g4gwvgw54pw24vwv-5000.app.github.dev/deleteBook" +
           params.id,
       )
       .then((res) => {
