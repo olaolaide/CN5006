@@ -20,7 +20,7 @@ function UpdateEmployees() {
 
     try {
       const response = await fetch(
-        "https://cautious-meme-5g4gwvgw54pw24vwv-5000.app.github.dev/api/update-salary",
+        "https://cautious-meme-5g4gwvgw54pw24vwv-5000.app.github.dev/api/persons/update-salary",
         {
           method: "PUT",
           headers: {
