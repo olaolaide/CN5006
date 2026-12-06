@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f3f4f6;
+  color: #111827;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.calculator-container {
+  width: 320px;
+  background-color: #1e1e24;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.calculator-display {
+  background-color: #121216;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 18px;
+  text-align: right;
+  min-height: 76px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+.previous-operand {
+  color: #9ca3af;
+  font-size: 0.95rem;
+  min-height: 1.2rem;
+}
+
+.current-operand {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.calculator-keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.calc-button {
+  height: 56px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.25rem;
+  font-weight: 500;
+  background-color: #2d2d36;
+  color: #ffffff;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    transform 0.05s ease;
+}
+
+.calc-button:hover {
+  background-color: #3b3b47;
+}
+
+.calc-button:active {
+  transform: scale(0.97);
+}
+
+.span-two {
+  grid-column: span 2;
+}
+
+.span-three {
+  grid-column: span 3;
+}
+
+.operator-btn {
+  background-color: #ff9f1c;
+  color: #121216;
+  font-weight: 600;
+}
+
+.operator-btn:hover {
+  background-color: #ffaf40;
+}
+
+.equals-btn {
+  background-color: #2ec4b6;
+  color: #121216;
+  font-weight: 600;
+}
+
+.equals-btn:hover {
+  background-color: #45d6c8;
+}
+
+.clear-btn {
+  background-color: #e71d36;
+  color: #ffffff;
+}
+
+.clear-btn:hover {
+  background-color: #f0384e;
+}
