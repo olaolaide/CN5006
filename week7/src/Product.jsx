@@ -4,7 +4,7 @@ const Product = ({ productName, price }) => {
     const priceWithVAT =
       Number(price) + (Number(price) * Number(vatRate)) / 100;
     document.getElementById("vatMessage").innerHTML =
-      `<b style="color:green">Price including VAT: £${priceWithVAT}</b>`;
+      `<b style="color:blue">Price including VAT: £${priceWithVAT}</b>`;
   };
   return (
     <div>
