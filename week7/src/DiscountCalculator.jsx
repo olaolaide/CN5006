@@ -4,7 +4,7 @@ const DiscountCalculator = ({ productName, price }) => {
     const priceWithDiscount =
       Number(price) - (Number(price) * Number(discountRate)) / 100;
     document.getElementById("discountMessage").innerHTML =
-      `<b style="color:green">Price including Discount: £${priceWithDiscount}</b>`;
+      `<b style="color:blue">Price including Discount: £${priceWithDiscount}</b>`;
   };
   return (
     <div style={{ marginTop: "50px" }}>
